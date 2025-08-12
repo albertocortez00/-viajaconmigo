@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Experiencias de Viaje</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            background-color: #fff5e1;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #ff914d, #ffbd59);
+            padding: 15px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffd6a5;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #ff914d;
+            border-left: 5px solid #ffbd59;
+            padding-left: 10px;
+        }
+        .blog-posts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .post {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .post:hover {
+            transform: translateY(-5px);
+        }
+        .post img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .post-content {
+            padding: 15px;
+        }
+        .post-content h3 {
+            color: #ff914d;
+            margin-bottom: 10px;
+        }
+        .post-content p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+        footer {
+            background: #ff914d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="articulos.HTML">Blog</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Blog de Viajes</h1>
+    </section>
+
+    <main class="container">
+        <h2>Entradas Destacadas</h2>
+        <div class="blog-posts">
+            <div class="post">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Playa">
+                <div class="post-content">
+                    <h3>Atardecer en Bali</h3>
+                    <p>Descubre la magia de los atardeceres en las playas de Bali, un espectáculo que enamora a cualquiera.</p>
+                </div>
+            </div>
+            <div class="post">
+                <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80" alt="Montañas">
+                <div class="post-content">
+                    <h3>Aventura en los Alpes</h3>
+                    <p>Una experiencia inolvidable explorando senderos y paisajes montañosos impresionantes.</p>
+                </div>
+            </div>
+            <div class="post">
+                <img src="https://images.unsplash.com/photo-1505678261036-a3fcc5e884ee?auto=format&fit=crop&w=800&q=80" alt="Ciudad">
+                <div class="post-content">
+                    <h3>Encanto de París</h3>
+                    <p>Recorriendo las calles llenas de historia y cultura en la ciudad más romántica del mundo.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Blog de Experiencias de Viaje | Todos los derechos reservados
+    </footer>
+
+</body>
+</html>

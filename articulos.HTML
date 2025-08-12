@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Artículos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            background-color: #fff5e1;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #ff914d, #ffbd59);
+            padding: 15px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffd6a5;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1515442261605-cd4ce00baf92?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #ff914d;
+            border-left: 5px solid #ffbd59;
+            padding-left: 10px;
+        }
+        .articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .article {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .article:hover {
+            transform: translateY(-5px);
+        }
+        .article img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .article-content {
+            padding: 15px;
+        }
+        .article-content h3 {
+            color: #ff914d;
+            margin-bottom: 10px;
+        }
+        .price {
+            color: #ff5e00;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .article-content p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+        footer {
+            background: #ff914d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="articulos.HTML">Artículos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Lista de Artículos</h1>
+    </section>
+
+    <main class="container">
+        <h2>Artículos Destacados</h2>
+        <div class="articles">
+            <div class="article">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Mochila">
+                <div class="article-content">
+                    <h3>Mochila de Viaje</h3>
+                    <div class="price">$1,200 MXN</div>
+                    <p>Diseño ergonómico y resistente al agua, ideal para aventuras largas.</p>
+                </div>
+            </div>
+            <div class="article">
+                <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=80" alt="Cámara">
+                <div class="article-content">
+                    <h3>Cámara Fotográfica</h3>
+                    <div class="price">$8,500 MXN</div>
+                    <p>Captura tus momentos con calidad profesional en cualquier lugar.</p>
+                </div>
+            </div>
+            <div class="article">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Maleta">
+                <div class="article-content">
+                    <h3>Maleta Rígida</h3>
+                    <div class="price">$2,300 MXN</div>
+                    <p>Ligera, segura y con amplio espacio para todo tu equipaje.</p>
+                </div>
+            </div>
+            <div class="article">
+                <img src="https://th.bing.com/th/id/R.681c558ad3718d25f72e6febc82b8299?rik=Ahje4nFyQbwAoQ&pid=ImgRaw&r=0" alt="Zapatos">
+                <div class="article-content">
+                    <h3>Zapatos para Senderismo</h3>
+                    <div class="price">$1,800 MXN</div>
+                    <p>Suela antideslizante y confort para largas caminatas en montaña.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Lista de Artículos | Todos los derechos reservados
+    </footer>
+
+</body>
+</html>
